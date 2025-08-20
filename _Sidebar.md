@@ -2,8 +2,8 @@
 
 * **Getting Started**
     * [فهرست آموزش ها](Home)
-    * [Prerequisites](Prerequisites)
-    * [Installation Guide](Installation-Guide)
+    * [آموزش راه اندازی](Prerequisites)
+    * [حل مشکلات و سوالات](Installation-Guide)
 
 * **Usage**
     * [Basic Usage](Basic-Usage)
