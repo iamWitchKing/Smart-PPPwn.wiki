@@ -1,7 +1,7 @@
 # PPPwn-Dolphin Wiki
 
 * **Getting Started**
-    * [Home](Home)
+    * [فهرست آموزش ها](Home)
     * [Prerequisites](Prerequisites)
     * [Installation Guide](Installation-Guide)
 
