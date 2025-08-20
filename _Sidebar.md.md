@@ -1,9 +1,9 @@
 # PPPwn-Dolphin Wiki
 
 * **Getting Started**
-    * [فهرست آموزش ها](Home)
-    * [آموزش راه اندازی](Prerequisites)
-    * [حل مشکلات و سوالات](Installation-Guide)
+    * [فهرست آموزش ها](فهرست آموزش ها)
+    * [آموزش راه اندازی](آموزش راه اندازی)
+    * [حل مشکلات و سوالات](حل مشکلات و سوالات)
 
 * **Usage**
     * [Basic Usage](Basic-Usage)
